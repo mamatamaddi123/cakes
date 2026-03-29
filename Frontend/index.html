@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cakes Time</title>
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <script>
+    (function () {
+      try {
+        const companyName = localStorage.getItem('site_company_name');
+        if (companyName) {
+          document.title = "Loading... | " + companyName;
+        }
+      } catch (e) { }
+    })();
+  </script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
